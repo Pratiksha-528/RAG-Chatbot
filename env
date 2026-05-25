@@ -1,0 +1,2 @@
+# Optional: Ollama base URL (if running locally, no API key needed)
+# OLLAMA_BASE_URL=http://localhost:11434

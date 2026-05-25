@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-core
+langchain-text-splitters
+faiss-cpu
+pypdf
+python-docx
+python-dotenv
+sentence-transformers
+tf-keras
